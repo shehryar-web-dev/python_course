@@ -1,0 +1,22 @@
+[project]
+name = "sales-analysis"
+version = "0.1.0"
+description = "Phase 7 — NumPy & Pandas sales analysis project"
+requires-python = ">=3.12"
+dependencies = [
+    "numpy>=1.26",
+    "pandas>=2.1",
+    "matplotlib>=3.8",
+    "seaborn>=0.13",
+]
+
+[project.optional-dependencies]
+interactive = [
+    "plotly>=5.18",
+    "jupyter>=1.0",
+    "ipykernel>=6.0",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
